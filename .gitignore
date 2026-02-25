@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv_step1/
+artifacts/models/
+artifacts/eval/
+artifacts/run/
+outputs/
